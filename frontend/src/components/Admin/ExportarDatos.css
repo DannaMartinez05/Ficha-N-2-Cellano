@@ -1,0 +1,82 @@
+.exportar-datos {
+  width: 100%;
+}
+
+.export-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.export-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.export-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.export-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.export-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.export-description {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.export-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+}
+
+.export-btn.exported {
+  background: #ef4444;
+  color: white;
+}
+
+.export-btn.generating {
+  background: #f59e0b;
+  color: white;
+  cursor: not-allowed;
+}
+
+.export-btn:not(.exported):not(.generating) {
+  background: #3b82f6;
+  color: white;
+}
+
+.export-btn:not(.exported):not(.generating):hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
